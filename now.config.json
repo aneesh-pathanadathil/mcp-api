@@ -1,0 +1,6 @@
+{
+  "scope": "x_snc_customer_o_1",
+  "scopeId": "2553540d934c7210570fbe427cba1027",
+  "name": "Customer O 1",
+  "tsconfigPath": "./src/server/tsconfig.json"
+}
